@@ -36,8 +36,7 @@ namespace LAB11
             Stat = new Label();                   
             Stat.Text = "Готово";
             Stat.Dock = DockStyle.Fill;
-            Stat.TextAlign = ContentAlignment.MiddleCenter;
-            Stat.Padding = new Padding(10, 0, 0, 0);
+            Stat.TextAlign = ContentAlignment.MiddleCenter;           
             panelBottom.Controls.Add(Stat);
 
             // Вкладки
